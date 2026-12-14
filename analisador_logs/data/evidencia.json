@@ -1,0 +1,25 @@
+{
+  "linhas": 1000,
+  "erros": 77,
+  "taxa_erro_pct": 7.7,
+  "p95_ms": 385,
+  "descartadas": 4,
+  "endpoints": {
+    "/api/pagamentos": {
+      "pedidos": 242,
+      "p95_ms": 374
+    },
+    "/api/pedidos": {
+      "pedidos": 235,
+      "p95_ms": 382
+    },
+    "/health": {
+      "pedidos": 267,
+      "p95_ms": 391
+    },
+    "/login": {
+      "pedidos": 256,
+      "p95_ms": 385
+    }
+  }
+}
